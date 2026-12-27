@@ -69,7 +69,7 @@ To rebuild the Word report from the Markdown source (requires [Pandoc](https://p
 
 ```bash
 cd docs
-pandoc Week1_Task_Report.md -o Week1_Task_Report.docx --toc --toc-depth=2
+pandoc Week1_Task_Report.md -o Week1_Task_Report.docx
 ```
 
 ## Notes

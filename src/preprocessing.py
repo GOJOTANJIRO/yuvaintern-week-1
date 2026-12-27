@@ -23,7 +23,7 @@ def clean_data(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     log: dict = {"rows_raw": int(len(df)), "columns_raw": int(df.shape[1])}
     df = df.copy()
 
-    text_cols = df.select_dtypes(include=["object", "str"]).columns
+    text_cols = [c for c in df.columns if pd.api.types.is_string_dtype(df[c])]
     df[text_cols] = df[text_cols].apply(lambda s: s.str.strip())
 
     log["duplicates_removed"] = int(df.duplicated().sum())
