@@ -2,7 +2,6 @@
 
 **AI Pioneers Internship, Machine Learning Internship**
 
-**Name:** [Your Name]  
 **Task:** Week 1: Python for Machine Learning & Data Preprocessing  
 **Dataset:** IBM Telco Customer Churn  
 **Date:** 27 December 2026
