@@ -4,13 +4,15 @@ Week 1 task for the **AI Pioneers Internship (Machine Learning)**: load a sample
 
 The sample dataset is the IBM **Telco Customer Churn** dataset: 7,043 customers of a fictional telecom company with 21 columns (demographics, subscribed services, contract and billing details, and the target `Churn`).
 
+Repository: <https://github.com/GOJOTANJIRO/yuvaintern-week-1>
+
 ## Deliverables
 
 | What | Where |
 |---|---|
 | Week 1 report (upload this to the task form) | `docs/Week1_Task_Report.docx` |
 | Report source (Markdown) | `docs/Week1_Task_Report.md` |
-| Description for the submission form (370+ words) | `docs/Submission_Description.txt` |
+| Description for the submission form (357 words) | `docs/Submission_Description.txt` |
 | Cleaned dataset | `outputs/cleaned_telco_churn.csv` |
 | Encoded + scaled train/test sets | `outputs/train_processed.csv`, `outputs/test_processed.csv` |
 | EDA charts | `outputs/plots/` |

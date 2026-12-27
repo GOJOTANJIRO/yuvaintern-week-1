@@ -296,6 +296,6 @@ Put together, the task gave me a checklist I can repeat on other datasets: inspe
 
 ---
 
-*GitHub repository: https://github.com/GOJOTANJIRO/telco-churn-preprocessing*
+*GitHub repository: https://github.com/GOJOTANJIRO/yuvaintern-week-1*
 
 *Prepared for the AI Pioneers Internship, Machine Learning Internship, Week 1.*
